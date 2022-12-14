@@ -10,7 +10,7 @@ P2PExams gives you a surety that AZ-801 exam dumps in three formats will be hand
 
 **Study Fast With Microsoft AZ-801 PDF Dumps Format**
 
-If you have little time due to a busy work schedule and aim to take the Windows Server Hybrid Administrator Associate AZ-801 exam, [Microsoft PDF Questions](https://www.p2pexams.com/microsoft) format would be handy for you. P2PExams follows strictly the Configuring Windows Server Hybrid Advanced Services AZ-801 exam syllabus. Compatibility of Microsoft AZ-801 PDF dumps with all smart devices including PCs, laptops, tablets, and, smartphones will surely make your [NEW_CERT-NAME] AZ-801 test preparation convenient. Thus, its portability will assist you to prepare for the Windows Server Hybrid Administrator Associate AZ-801 exam irrespective of where you are and what the time is. The Microsoft PDF Questions file allows you to make notes as it is printable.
+If you have little time due to a busy work schedule and aim to take the Windows Server Hybrid Administrator Associate AZ-801 exam, [Microsoft PDF Questions](https://www.p2pexams.com/microsoft) format would be handy for you. P2PExams follows strictly the Configuring Windows Server Hybrid Advanced Services AZ-801 exam syllabus. Compatibility of Microsoft AZ-801 PDF dumps with all smart devices including PCs, laptops, tablets, and, smartphones will surely make your AZ-801 test preparation convenient. Thus, its portability will assist you to prepare for the Windows Server Hybrid Administrator Associate AZ-801 exam irrespective of where you are and what the time is. The Microsoft PDF Questions file allows you to make notes as it is printable.
 
 **Microsoft AZ-801 Practice Test Software - (Desktop And Web-based)**
 
